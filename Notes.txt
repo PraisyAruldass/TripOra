@@ -1,0 +1,29 @@
+Bootstrap:
+---------
+
+Bootstrap is an Efficient CSS framework that contains several inbuild classess to 
+build a website.
+
+CSS                    BOOTSTRAP
+margin  --               m
+padding                  p
+margin L/R  ---          mx -- stands for margin left and Right
+margin T/B  ---          my -- stands for Top and Bottom
+font        --           f
+font-weight              fw 
+display                   d 
+
+
+sm -- small
+md -- medium
+lg -- large
+xs -- Extra small
+
+
+
+
+
+
+
+
+
